@@ -1,5 +1,15 @@
 .Kone {
-    color: white;
+    color: black;
     text-align: center;
     font-size: 200px;
+}
+@media (max-width: 1400px) {
+    html {
+        background-color: black;
+
+    }
+    .Kone {
+        color: white;
+    }
+
 }
